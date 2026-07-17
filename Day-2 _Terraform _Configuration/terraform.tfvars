@@ -1,0 +1,6 @@
+cidr_block = "10.0.0.0/16"
+tag = "my-vpc-1"
+cidr_block_vpc2 = "10.0.0.0/24"
+tag_VPC2 = "my-vpc-2"
+cidr_block_subnet = "10.0.0.0/24"
+tag_subnet = "my-subnet"
